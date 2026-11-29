@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "zooop",
+  "displayName": "ZOOOP",
+  "version": "1.0.0",
+  "description": "Make AI videos and images from your agent: run one-click trend templates or top models on your photos, upload media and track generations.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Turn my dog's photo into a Christmas video",
+    "Find a fun video template for a photo of me and my friends",
+    "Make an image of a cozy winter cabin at sunset"
+  ],
+  "author": {
+    "name": "ZOOOP",
+    "url": "https://zooop.ai"
+  },
+  "homepage": "https://zooop.ai/api-docs#mcp",
+  "repository": "https://github.com/zooopai/zooop-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ai video",
+    "ai image",
+    "video generation",
+    "image generation",
+    "text to video",
+    "image to video",
+    "photo to video",
+    "video templates",
+    "zooop"
+  ]
+}
