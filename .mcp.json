@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zooop": {
+      "type": "http",
+      "url": "https://mcp.zooop.ai/mcp"
+    }
+  }
+}

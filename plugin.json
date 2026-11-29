@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "zooop",
+  "version": "1.0.0",
+  "description": "Make AI videos and images from your agent: run one-click trend templates or top models on your photos, upload media and track generations.",
+  "author": {
+    "name": "ZOOOP",
+    "url": "https://zooop.ai"
+  },
+  "homepage": "https://zooop.ai/api-docs#mcp",
+  "repository": "https://github.com/zooopai/zooop-mcp",
+  "license": "MIT",
+  "keywords": [
+    "ai video",
+    "ai image",
+    "video generation",
+    "image generation",
+    "text to video",
+    "image to video",
+    "photo to video",
+    "video templates",
+    "zooop"
+  ]
+}

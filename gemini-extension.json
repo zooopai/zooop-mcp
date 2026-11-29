@@ -1,0 +1,10 @@
+{
+  "name": "zooop",
+  "version": "1.0.0",
+  "description": "Make AI videos and images from your agent: run one-click trend templates or top models on your photos, upload media and track generations.",
+  "mcpServers": {
+    "zooop": {
+      "httpUrl": "https://mcp.zooop.ai/mcp"
+    }
+  }
+}
