@@ -1,0 +1,18 @@
+{
+  "name": "zooop",
+  "owner": {
+    "name": "ZOOOP",
+    "email": "support@zooop.ai"
+  },
+  "metadata": {
+    "description": "ZOOOP plugin: AI video and image generation over the hosted ZOOOP MCP server."
+  },
+  "plugins": [
+    {
+      "name": "zooop",
+      "source": "./",
+      "description": "Make AI videos and images from your agent: run one-click trend templates or top models on your photos, upload media and track generations.",
+      "version": "1.0.0"
+    }
+  ]
+}
